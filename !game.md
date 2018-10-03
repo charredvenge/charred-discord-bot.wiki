@@ -20,17 +20,17 @@ Thanks to trash can for helping with the first draft of instructions, and mgrev 
 
 *Shorthand: `!game b`*
 
-### balance [@user]
+### balance [@user] (Not Yet Implemented)
 
 `!game balance @user`, where `@user` is a Discord mention of the target user, gives the current balance of the target. It is equivalent to the targeted user using `!game balance`.
 
 ![game balance](https://i.imgur.com/41UO9Q2.png)
 
-## leaderboard
+## leaderboard (Not Yet Implemented)
 
 `!game leaderboard` display the 5 players with the highest balances. 
 
-## free
+## free (Not Yet Implemented)
 
 `!game free` gives you free credits! You must be below a certain threshold to get the free credits. You will be given a random amount of credits. The "Loot Table" of the free credits is shown below:
 
@@ -51,7 +51,7 @@ credits | chance
 
 # Games
 
-## coinflip [credits]
+## coinflip [credits] (Not Yet Implemented)
 
 `!game coinflip [credits]`, where credits is a number, will coinflip that amount of credits. You will randomly either lose that many credits or gain that many credits.
 
@@ -59,9 +59,9 @@ credits | chance
 
 `!game blackjack [credits]`, where credits is a number, will start a game of blackjack and bet that amount of credits. The credits are immediately removed from your balance.
 
-`!game hit` tells the dealer to deal you one more card.
+`!game bj hit` tells the dealer to deal you one more card.
 
-`!game stand` will stand (ending the game).
+`!game bj stand` will stand (ending the game).
 
 Blackjack payouts vary depending on your win. Below is the amount of credits you will receive for each ending scenario.
 
@@ -69,10 +69,10 @@ Scenario | Payout
 --|--
 Loss | 0
 Push (draw) | 1 * inital bet (breaks even)
-Win | 2.5 * initial bet
-Win with Blackjack | 3.5 * initial bet
+Win | 2 * initial bet
+Win with Blackjack | 2.5 * initial bet
 
-## slots [credits]
+## slots [credits] (Not Yet Implemented)
 
 `!game slots [credits]`, where credits is a number, will spend that many credits and pull a slot machine.
 
