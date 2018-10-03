@@ -1,5 +1,7 @@
 # !game
 
+**NOTE: ** As of 02 October, most of the bot has been rewritten, and not all the game commands are fully implemented yet.
+
 !game is a stupid gambling game for the bot. Use the following commands to play and manage your credits. Note that most commands will not give a response in #general, please restrict it to [#bot_spam](https://discord.gg/USktR6m).
 
 **Credits** are a fake currency used only for CharredBot. They are literally worthless, except the person with the most credits is clearly better than the scrubs below them. Credits are always whole values and are rounded down.
