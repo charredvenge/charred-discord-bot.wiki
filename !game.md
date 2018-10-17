@@ -2,9 +2,9 @@
 
 **NOTE:** As of 02 October, most of the bot has been rewritten, and not all the game commands are fully implemented yet.
 
-!game is a stupid gambling game for the bot. Use the following commands to play and manage your credits. Note that most commands will not give a response in #general, please restrict it to [#bot_spam](https://discord.gg/USktR6m).
+!game is a stupid gambling game for the bot. Use the following commands to play and manage your credits. Note that some commands will not give a response in #general, please restrict it to the server's dedicated bot channel to limit spam.
 
-**Credits** are a fake currency used only for CharredBot. They are literally worthless, except the person with the most credits is clearly better than the scrubs below them. Credits are always whole values and are rounded down.
+**Credits** are a fake currency used only for CharredBot. They are literally worthless, except the person with the most credits is clearly better than the scrubs below them. Credits are always whole number values and are rounded down.
 
 Please keep in mind that !game is just for fun. It is **not** an accurate simulation of gambling. CharredBot is rigged so you have a very slight profit. Gambling such as CS:GO coinflip and roulette are NEVER in the users' favor.
 
@@ -28,24 +28,17 @@ Thanks to trash can for helping with the first draft of instructions, and mgrev 
 
 ![game balance](https://i.imgur.com/41UO9Q2.png)
 
-## leaderboard (Not Yet Implemented)
+## leaderboard
 
-`!game leaderboard` display the 5 players with the highest balances. 
+`!game leaderboard` display the 10 players with the highest balances. 
 
-## free (Not Yet Implemented)
+## free
 
-`!game free` gives you free credits! You must be below a certain threshold to get the free credits. You will be given a random amount of credits. The "Loot Table" of the free credits is shown below:
+`!game free` gives you free credits! You will be given a random amount of credits. 
 
-credits | chance
---|--
-10|25%
-15|25%
-20|25%
-40|12.5%
-80|6.25%
-160|6.25%
 
-## give \[@user] \[credits]
+
+## give \[@user] \[credits] (Not Yet Implemented)
 
 `!game give [@user] [credits]`, where `@user` is a Discord mention of the target user and credits is a number, will send that many credits to the target.
 
@@ -72,30 +65,30 @@ Scenario | Payout
 Loss | 0
 Push (draw) | 1 * inital bet (breaks even)
 Win | 2 * initial bet
-Win with Blackjack | 2.5 * initial bet
+Win with Blackjack | 2.7 * initial bet
 
 ## slots [credits] (Not Yet Implemented)
 
 `!game slots [credits]`, where credits is a number, will spend that many credits and pull a slot machine.
 
-The payout is determined by the 3 icons in the middle row of the display. Icons divided into 3 tiers:
+The payout is determined by the 3 icons in the middle row of the display. Icons divided into tiers:
 
-![slots tiers](https://i.imgur.com/XYIoCA5.png)
+![slots tiers](https://i.imgur.com/j5u6ow9.png)
 
 Based on the combinations of the icons, you will receive one of these payouts. If multiple combinations occur, the machine gives you the highest applicable payout possible. The payout listed is a multiplier, the actual amount paid is your initial bet * payout multiplier, rounded down to the nearest whole credit.
 
-Combination | Payout | Probability (%)
---|--|--
-None | 0 | 54.45
-3 of any Tier 1 | 1.3 | 06.99
-3 of any Tier 2 | 5 | 00.88
-2 of any Tier 3 | 1 | 07.22
-3 of any Tier 3 | 8 | 00.88
-2 matching Tier 1 | 2 | 21.00
-3 matching Tier 1 | 14 | 01.17
-2 matching Tier 2 | 3 | 03.61
-3 matching Tier 2 | 69 | 00.11
-2 matching Tier 3 | 7 | 03.60
-3 matching Tier 3 | 70 | 00.11
-
-\* *probabilities based on simulation of 10 million trials rounded to nearest hundredth of a percent*
+Combination | Payout
+--|--
+3 of any tier 2 | 20
+2 of any tier 3 | 4
+3 of any tier 3 | 45
+2 of any tier 4 | 5
+3 of any tier 4 | 50
+2 of the same tier 1 | 1
+3 of the same tier 1 | 15
+2 of the same tier 2 | 3
+3 of the same tier 2 | 40
+2 of the same tier 3 | 8
+3 of the same tier 3 | 500
+2 of the same tier 4 | 10
+3 of the same tier 4 | 1000
