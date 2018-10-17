@@ -22,7 +22,7 @@ Thanks to trash can for helping with the first draft of instructions, and mgrev 
 
 *Shorthand: `!game b`*
 
-### balance [@user] (Not Yet Implemented)
+### balance [@user]
 
 `!game balance @user`, where `@user` is a Discord mention of the target user, gives the current balance of the target. It is equivalent to the targeted user using `!game balance`.
 
@@ -36,7 +36,13 @@ Thanks to trash can for helping with the first draft of instructions, and mgrev 
 
 `!game free` gives you free credits! You will be given a random amount of credits. 
 
+The number of credits received is determined by rolling two dice and multiplying the results. One die has the numbers 2, 2, 3, 4, 5, 6 on it, and the other has 1, 1, 1, 10, 10, 50. 
 
+Statistic | Value
+-- | --
+Mean | 44.61
+StDev | 72.20
+Median | 13
 
 ## give \[@user] \[credits] (Not Yet Implemented)
 
@@ -67,7 +73,7 @@ Push (draw) | 1 * inital bet (breaks even)
 Win | 2 * initial bet
 Win with Blackjack | 2.7 * initial bet
 
-## slots [credits] (Not Yet Implemented)
+## slots [credits]
 
 `!game slots [credits]`, where credits is a number, will spend that many credits and pull a slot machine.
 
